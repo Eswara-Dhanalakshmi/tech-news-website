@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechPulse - Tech News Website</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+
+
+.navbar{
+    background:#001845;
+    width:90%;
+    margin:20px auto;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:12px;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#3b82f6;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.search-box input{
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+}
+
+
+
+.hero{
+    width:90%;
+    margin:20px auto;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+    border-radius:15px;
+}
+
+.hero-content{
+    width:45%;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.hero-content p{
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:25px;
+    color:#555;
+}
+
+.hero-content button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 28px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.hero-image{
+    width:50%;
+}
+
+.hero-image img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+
+
+.news{
+    width:90%;
+    margin:50px auto;
+}
+
+.news h2{
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+.news-container{
+    display:flex;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    width:33%;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 15px;
+    color:#555;
+}
+
+.card a{
+    display:block;
+    padding:15px;
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+
+.categories{
+    width:90%;
+    margin:50px auto;
+}
+
+.categories h2{
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+.category-box{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.category{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    min-width:180px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    font-size:20px;
+}
+
+
+
+.about{
+    width:90%;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.about h2{
+    margin-bottom:15px;
+    font-size:36px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.7;
+    color:#555;
+}
+
+
+
+footer{
+    background:#001845;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+    }
+
+    .hero-content,
+    .hero-image{
+        width:100%;
+    }
+
+    .hero-image{
+        margin-top:20px;
+    }
+
+    .news-container{
+        flex-direction:column;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Tech<span>Pulse</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search news...">
+    </div>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>Latest Tech News</h1>
+
+        <p>
+            Stay updated with the latest technology
+            trends, innovations and breakthroughs
+            happening around the world.
+        </p>
+
+        <button>Read More</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="img1.webp" alt="">
+    </div>
+
+</section>
+
+<section class="news">
+
+    <h2>Top News</h2>
+
+    <div class="news-container">
+
+        <div class="card">
+            <img src="img2.webp" alt="">
+            <h3>AI Revolution Continues</h3>
+            <p>Discover how artificial intelligence is transforming industries worldwide.</p>
+            <a href="#">Read More →</a>
+        </div>
+
+        <div class="card">
+            <img src="img3.jpg" alt="">
+            <h3>Cybersecurity Updates</h3>
+            <p>Learn about the latest security threats and how companies are responding.</p>
+            <a href="#">Read More →</a>
+        </div>
+
+        <div class="card">
+            <img src="img4.jpg" alt="">
+            <h3>Cloud Computing Growth</h3>
+            <p>Cloud technology continues to power innovation and business transformation.</p>
+            <a href="#">Read More →</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="categories">
+
+    <h2>Categories</h2>
+
+    <div class="category-box">
+        <div class="category">🧠 AI</div>
+        <div class="category">💻 Programming</div>
+        <div class="category">☁️ Cloud</div>
+        <div class="category">🔒 Cybersecurity</div>
+        <div class="category">📱 Gadgets</div>
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2>About TechPulse</h2>
+
+    <p>
+        TechPulse is a modern technology news website
+        that keeps readers informed about Artificial
+        Intelligence, Cybersecurity, Programming,
+        Cloud Computing and the latest tech trends.
+    </p>
+
+</section>
+
+<footer>
+    <p>© 2026 TechPulse | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
